@@ -1,0 +1,5 @@
+name = "doubao-nobel-topological-order-stringnet-physics-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
